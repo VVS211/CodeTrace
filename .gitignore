@@ -1,0 +1,27 @@
+# Local runtime database & snapshots
+.codetrace/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Dependencies & build output
+node_modules/
+dist/
+*.zip
+
+# Test fixtures & scratch artifacts
+.test-data*/
+.test-data-qa/
+scratch/
+
+# Secrets, logs & IDE / OS files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
